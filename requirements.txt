@@ -1,6 +1,7 @@
 # Langchain Core
 langchain
 langchain-core
+langchain-community
 
 # OpenAI Integration
 langchain-openai
@@ -36,3 +37,5 @@ google
 pydantic
 
 grandalf # for drawing chain graphs
+
+pypdf
