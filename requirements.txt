@@ -2,6 +2,8 @@
 langchain
 langchain-core
 langchain-community
+langchain_text_splitters
+langchain_experimental
 
 # OpenAI Integration
 langchain-openai
