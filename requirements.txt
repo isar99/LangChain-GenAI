@@ -4,6 +4,8 @@ langchain-core
 langchain-community
 langchain_text_splitters
 langchain_experimental
+langchain_chroma
+chromadb
 
 # OpenAI Integration
 langchain-openai
@@ -41,3 +43,5 @@ pydantic
 grandalf # for drawing chain graphs
 
 pypdf
+tiktoken
+
