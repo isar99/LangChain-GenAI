@@ -4,15 +4,15 @@ langchain-core
 langchain-community
 langchain_text_splitters
 langchain_experimental
+
+# RAG
+pypdf
+tiktoken
 langchain_chroma
 chromadb
-
-# OpenAI Integration
-langchain-openai
-openai
-
-# Anthropic Integration
-langchain-anthropic
+faiss-cpu
+wikipedia
+langchain_classic
 
 # Google Gemini (PaLM) Integration
 langchain-google-genai
@@ -30,18 +30,9 @@ python-dotenv
 numpy
 scikit-learn
 
-# Groq Inegration
-langchain-groq
-
 streamlit
-
-# Google AI (Gemini)
-google
 
 pydantic
 
 grandalf # for drawing chain graphs
-
-pypdf
-tiktoken
 

@@ -1,2 +1,4 @@
 1. Movie recommender system based on user preferences, ratings, and viewing history.
 2. Traffic prediction in particular routes.
+3. Linkedin profile analyzer to suggest improvements and optimize visibility.
+4. LinkedIn job recommendation system based on user skills, experience, and interests.
