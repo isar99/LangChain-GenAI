@@ -36,3 +36,9 @@ pydantic
 
 grandalf # for drawing chain graphs
 
+youtube-transcript-api
+
+# Agents Requirements
+duckduckgo-search
+
+
